@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Backend Developer</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+    }
+    header {
+      padding: 30px;
+      text-align: center;
+      background: #111;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 40px;
+      color: #4cc9f0;
+    }
+    header p {
+      margin: 5px 0 0 0;
+      color: #ccc;
+      font-size: 18px;
+    }
+    .section {
+      padding: 60px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #4cc9f0;
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+    .card {
+      background: #141414;
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      border: 1px solid #222;
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #4cc9f0;
+    }
+    .skills span {
+      display: inline-block;
+      background: #1a1a1a;
+      padding: 8px 15px;
+      margin: 5px;
+      border-radius: 8px;
+      border: 1px solid #333;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #777;
+      background: #0b0b0b;
+      margin-top: 30px;
+    }
+    a {
+      color: #4cc9f0;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p>Backend Developer – Laravel & MySQL</p>
+  </header>
+
+  <div class="section">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        I'm a backend developer specializing in Laravel, APIs, MySQL, and modern backend systems.
+        I love building clean, scalable, and secure applications.
+      </p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Skills</h2>
+    <div class="card skills">
+      <span>Laravel</span>
+      <span>PHP</span>
+      <span>MySQL</span>
+      <span>REST API</span>
+      <span>Authentication</span>
+      <span>Git / GitHub</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>Project Title</h3>
+      <p>Short description about the project. Built using Laravel, MySQL, and modern backend practices.</p>
+      <a href="#">View Project</a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Contact</h2>
+    <div class="card">
+      <p>Email: <a href="mailto:your@email.com">your@email.com</a></p>
+      <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Your Name — All Rights Reserved
+  </footer>
+</body>
+</html>
